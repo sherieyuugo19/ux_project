@@ -1,4 +1,4 @@
-# # Idea: SPOILER
+# Idea: SPOILER
 
 App name: SPOILER
 

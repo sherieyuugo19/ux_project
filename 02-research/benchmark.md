@@ -1,55 +1,58 @@
-# Step 2 · SPOILER competitor benchmark
+# SPOILER · Competitor Benchmark
 
-## Research task
+## Main task I tested
 
-Explore how people can read the same fiction book independently, track progress and share reactions without unwanted spoilers.
+Find a way to start or join a shared reading activity for a fiction book with another person, track each other's reading progress and exchange reactions without revealing content the other person has not read yet.
 
-## Competitors
+## Device and width
 
-1. Bookties — https://bookties.app/
-2. Gloss — https://apps.apple.com/ru/app/gloss-read-with-friends/id6762062764
-3. ReadWith — https://readwith.app/
+Device: IPhone 17 Pro Max
 
-## Test setup
+Platform: iOS
 
-Use the same task for each product:
+Screen width: <width in px>
 
-**Task:** Find how to start or join a shared reading activity, track progress and exchange reactions.
+For websites, use Chrome DevTools device mode at phone width. Record the actual platform and width used for each competitor if they differ.
 
-For each product, record:
-- Device and platform used.
-- Starting point and any sign-in requirements.
-- Steps and taps needed to complete the task.
-- Screenshots of relevant screens.
-- Features that work well.
-- Difficulties or unclear interactions.
+## Benchmark
 
-## Comparison
-
-| | Bookties | Gloss | ReadWith |
+| | A: Bookties | B: Gloss | C: ReadWith |
 |---|---|---|---|
-| Platform tested | | | |
-| Task completed | | | |
-| Number of taps | | | |
-| Screenshots | | | |
-| What works well | | | |
-| Difficulties | | | |
-| Relevant features | | | |
+| **Taps to goal** | <number / not completed> | <number / not completed> | <number / not completed> |
+| **Works** | 1. <br>2. <br>3. | 1. <br>2. <br>3. | 1. <br>2. <br>3. |
+| **Fails** | 1. <br>2. <br>3. | 1. <br>2. <br>3. | 1. <br>2. <br>3. |
+| **Review quotes** | 1. "<quote>" <br>2. "<quote>" | 1. "<quote>" <br>2. "<quote>" | 1. "<quote>" <br>2. "<quote>" |
 
-## Questions to investigate
+Competitor links:
 
-- How is reading progress displayed?
-- Can readers share notes, highlights or reactions?
-- How does the product handle spoilers?
-- What happens when readers progress at different speeds?
-- How are invitations and shared reading activities organised?
+- A: Bookties — https://bookties.app/
+- B: Gloss — https://apps.apple.com/ru/app/gloss-read-with-friends/id6762062764
+- C: ReadWith — https://readwith.app/
 
-## Patterns and opportunities
+For each competitor:
+- Count taps from the starting screen to the closest equivalent of the task goal.
+- If the task cannot be completed, write "not completed" and explain why.
+- Screenshot every step and save the images in `02-research/img/`.
+- Record three things that work and three things that fail, based on direct testing.
+- Look for two 1- or 2-star reviews in the App Store or Google Play and copy the exact quotes with their source links. If no app store listing or relevant reviews are available, state this instead of inventing or substituting quotes.
 
-Record useful interaction patterns observed directly.
+## Patterns to reuse
 
-Identify possible gaps only after testing the products. The value of mutual confirmation before revealing reactions remains a hypothesis to validate through user research.
+- **Bookties:** <observed pattern worth reusing>
+- **Gloss:** <observed pattern worth reusing>
+- **ReadWith:** <observed pattern worth reusing>
+
+Explain briefly why each pattern could support the SPOILER user journey.
+
+## Gaps nobody solves
+
+Identify needs that none of the three products meets well, based on the same task and the evidence collected.
+
+- <gap supported by benchmark evidence>
+- <gap supported by benchmark evidence>
+
+These gaps should help explain the opportunity for SPOILER. Do not treat an unverified feature as a confirmed gap.
 
 ## AI use
 
-ChatGPT helped organise and simplify the benchmark template. Product testing, screenshots, observations and conclusions will be completed by the student.
+ChatGPT helped organise the benchmark structure and adapt the research task to SPOILER. 
