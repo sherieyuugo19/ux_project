@@ -71,7 +71,7 @@ This document presents the results of the *Reading Habits and Shared Reading Sur
 ### Q6. Have you ever postponed discussing a book because you or the other person had not finished a particular part yet?
 
 **Results (number of selections):**
-- Sometimes — 9
+- Sometimes — 7
 - Rarely — 5
 - Yes, often — 4
 
@@ -110,8 +110,3 @@ This document presents the results of the *Reading Habits and Shared Reading Sur
 - No — 4
 
 ![Q9 survey results](img/survey-q9.png)
-
-
-## 5. AI use
-
-AI assistance was used to organise the survey results and prepare this document.
