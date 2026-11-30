@@ -1,5 +1,7 @@
 # Journey Map
 
+![Journey Map](img/journey-map.png)
+
 ## Main task
 Discuss a fiction book with another person reading the same book.
 
