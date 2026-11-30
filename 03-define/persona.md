@@ -1,23 +1,33 @@
-# Persona · <name>
+# Persona — SPOILER
 
-<One line of situation: age, life, the moment the task happens>
+## 1. Name and situation
 
-## Goal (in their words)
-"<quote or close paraphrase>" (P2)
+**Sherie** — a woman who reads fiction for pleasure and enjoys sharing thoughts and discussing books with other readers.
 
-## Behaviours today: what they actually do
-1.
-2.
-3.
+## 2. Goal
 
-## Frustrations (from my insights)
-1.
-2.
-3.
+"I often want to share my thoughts and feeling." (P1)
 
-## Context
-Device: · Time pressure: · Place: · Connectivity:
+## 3. Behaviours
 
-## Quotes behind this persona
-- "<quote>" (P2)
-- "<quote>" (P4)
+- Shares book recommendations, quotes and screenshots with friends (P1, P2).
+- Uses WhatsApp, Instagram and Reddit to discuss books and exchange theories (P2, P3).
+- Saves quotes and thoughts in phone notes (P3).
+
+## 4. Frustrations
+
+- Finds it difficult to discuss a book when readers progress at different speeds (P2).
+- Avoids online discussions because they may reveal spoilers (P2, P3).
+- Has no single place to keep thoughts and discuss a book with others (P3).
+
+## 5. Context
+
+- **Device:** Uses a phone for messaging, screenshots and saving notes (P2, P3).
+- **Time:** Reads before sleeping, on weekends and during free time (P2, P3).
+- **Place:** Budapest, Hungary
+- **Connectivity:** Not specified in the interviews.
+
+## Real quotes
+
+- "I often want to share my thoughts and feeling." — P1
+- "I don't really have one place where I can keep my thoughts and discuss a book with others." — P3
