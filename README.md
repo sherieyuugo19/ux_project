@@ -1,6 +1,6 @@
-# SPOILER · A Two-Person Shared Reading Companion
+# SPOILER · A Two-Person Shared Reading Companion · by Aliche Migal
 
-Student: Aliche Migal · Platform: iOS  
+Platform: iOS  
 Figma design file: <link, "anyone with the link can view">  
 FigJam research board: [<link, "anyone with the link can view">](https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
 Prototype: <link, from step 6>
