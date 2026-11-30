@@ -1,8 +1,10 @@
 # Step 3 · Three insights
 
-Affinity map: 
-img/affinity-map-01.png
-img/affinity-map-02.png
+## Affinity Map
+
+![Affinity Map — part 1](img/affinity-map-01.png)
+
+![Affinity Map — part 2](img/affinity-map-02.png)
 
 
 ## Insight 1
