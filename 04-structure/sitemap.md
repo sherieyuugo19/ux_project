@@ -15,7 +15,9 @@ Navigation pattern: **List that drills down**, because users move from the home 
 | 09 | Mutual Reveal | Show both readiness statuses; keep thoughts hidden until both readers confirm, then reveal them together. |
 | 10 | Discussion | View and discuss both readers' revealed thoughts for the selected chapter. |
 
-User flow of the main journey: img/user-flow.png
+## User Flow
+
+![SPOILER User Flow](img/user-flow.png)
 
 States designed: loading (Loading / Splash Screen) · empty (Home Page, Chapter & My Thoughts) · error (Sign In, Invite Partner, Add / Edit Thought) · success (Create Reading Space, Invite Partner, Add / Edit Thought, Mutual Reveal).
 
