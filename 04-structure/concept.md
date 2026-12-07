@@ -1,20 +1,23 @@
 # Step 4 · Concept
 
-Crazy 8s: img/crazy8s.jpg   ·   Chosen: box <n> (combined with box <m>), because <reason>
-
 ## Value proposition
-For <persona> who <need>,
-<app> is a <mobile app | responsive web service>
-that <the one thing it does>, so that <the outcome for the person>.
-Unlike <the strongest competitor from my benchmark>, it <the difference>.
+
+For readers who enjoy sharing thoughts about fiction books but read at different speeds,  
+SPOILER is an iOS mobile app  
+that lets two readers privately save their thoughts and reveal them to each other only when both are ready, so that they can discuss a book without spoilers.  
+Unlike ReadWith, it focuses on a two-person reading experience with mutual confirmation before thoughts are revealed.
 
 ## Concept in one paragraph
-What the person sees first, the one main journey, and what makes it different.
+
+Users see their shared book and individual reading progress on the home screen. Each reader can save private thoughts, quotes and theories while reading. These remain hidden until both readers confirm they are ready to reveal their thoughts for the same chapter. The app then reveals both sets of thoughts simultaneously, allowing them to discuss the book without spoilers.
 
 ## Out of scope
-1.
-2.
-3.
+
+1. A built-in ebook reader or selling/distributing book content.
+2. Public feeds, communities, follower systems or matching with strangers.
+3. AI-generated interpretations, summaries or automatic spoiler detection.
+
 
 ## AI use in this step
-<tool · what for · what I changed>, or: none
+
+ChatGPT · helped structure the concept and write the value proposition based on research findings · 
