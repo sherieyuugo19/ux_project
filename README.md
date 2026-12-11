@@ -1,9 +1,10 @@
 # SPOILER · A Two-Person Shared Reading Companion · by Aliche Migal
 
 Platform: iOS  
-Figma design file: www....
-FigJam research board: wwww...
-(https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
+
+- Figma design file: www....
+- FigJam research board: wwww...
+- (https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
 
 ## The idea in one sentence
 
