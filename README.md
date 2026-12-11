@@ -1,5 +1,8 @@
 # SPOILER · A Two-Person Shared Reading Companion · by Aliche Migal
 
+<img src="https://img.magnific.com/free-vector/butterfly-colorful-logo-template_361591-1587.jpg?semt=ais_hybrid&w=740&q=80" />
+
+
 Platform: iOS  
 
 - Figma design file: www....
