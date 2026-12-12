@@ -4,7 +4,6 @@
   <img src="img/spoiler-logo.png" width="120" alt="SPOILER logo">
 </p>
 
-
 Platform: iOS  
 
 - Figma design file: www....
