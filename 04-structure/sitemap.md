@@ -1,24 +1,46 @@
-# Information architecture
+# Information Architecture
 
-Navigation pattern: **List that drills down**, because users move from the home screen to their shared book, chapters, thoughts and discussion.
+Navigation pattern: **List that drills down**.
 
-| # | Screen | Content and actions on it |
+## Main Screens
+
+| # | Screen | Main content |
 |---|---|---|
-| 01 | Loading / Splash Screen | SPOILER logo; brief loading state while the app opens. |
-| 02 | Welcome / Sign In | App introduction; sign in or create an account. |
-| 03 | Home Page | Active shared book, both readers' progress and reading status; create or open a reading space. |
-| 04 | Create Reading Space | Create a space for two readers and select the book. |
-| 05 | Invite Partner | Send an invitation and show whether the second reader has joined. |
-| 06 | Book Overview | Book details, chapter list and both readers' progress. |
-| 07 | Chapter & My Thoughts | Selected chapter, personal notes and quotes; view reveal status. |
-| 08 | Add / Edit Thought | Write, edit or save a private thought, quote or theory for the chapter. |
-| 09 | Mutual Reveal | Show both readiness statuses; keep thoughts hidden until both readers confirm, then reveal them together. |
-| 10 | Discussion | View and discuss both readers' revealed thoughts for the selected chapter. |
+| 01 | Loading / Splash | SPOILER logo |
+| 02 | Welcome / Sign In | Sign in or create an account |
+| 03 | Home / Reading Now | Active book, reading progress and Mutual Reveal status |
+| 04 | Create Reading Space | Select a book |
+| 05 | Invite Partner | Invite the second reader |
+| 06 | Book Overview | Book details and chapter list |
+| 07 | Chapter Reading | Current chapter and reading progress |
+| 08 | Reading Moment / Your Thoughts | Save private thoughts, quotes and highlights |
+| 09 | Discussion Locked | Waiting for the partner's confirmation |
+| 10 | Discussion | Revealed thoughts and conversation |
+| 11 | Profile | User and account settings |
 
-## User Flow
+## Bottom Navigation
 
-![SPOILER User Flow](img/user-flow.png)
+- Reading
+- Journal
+- Discuss
+- Library
 
-States designed: loading (Loading / Splash Screen) · empty (Home Page, Chapter & My Thoughts) · error (Sign In, Invite Partner, Add / Edit Thought) · success (Create Reading Space, Invite Partner, Add / Edit Thought, Mutual Reveal).
+Profile is accessed through the profile icon.
 
-Wireframes (Figma page 03 Wireframes): img/wireframes.png
+## Main User Flow
+
+Sign In → Home → Book Overview → Chapter Reading → Your Thoughts → Home → Discuss.
+
+If both readers are ready, Discussion opens. Otherwise, Discussion Locked is shown.
+
+## Create Reading Space Flow
+
+Home → Create Reading Space → Select a Book → Invite Partner → Book Overview.
+
+## Mutual Reveal
+
+Thoughts remain private until both readers confirm they are ready. Mutual Reveal is part of Home, not a separate screen.
+
+## Key Prototype Screens
+
+Welcome / Sign In, Home, Book Overview, Chapter Reading, Your Thoughts, Discussion Locked and Discussion.
