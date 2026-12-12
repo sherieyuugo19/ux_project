@@ -1,20 +1,29 @@
-#Хорошо. Убираем таблицу Contrast полностью. Остальную структуру оставляем.
-
 # Step 5 · UI Review
 
-**Platform kit:** Own iOS UI design system (custom components and visual style).
+**Platform:** iOS  
+**Design system:** Custom visual system and components designed for the SPOILER iOS interface.  
+**Review scope:** A documentation-based heuristic review of the defined screens and user flow. This is a design review, not a usability test.
 
-## Heuristic Review (heuristics 1, 2, 3, 5 and 9)
+## Heuristic review
 
-| Screen                         | Heuristic                                       | What I saw                                                                     | Severity 0–3 | Fix                                        | Fixed? |
-| ------------------------------ | ----------------------------------------------- | ------------------------------------------------------------------------------ | ------------ | ------------------------------------------ | ------ |
-| Home / Reading Now             | 1. Visibility of system status                  | Reading progress and reveal status are displayed.                              | 1            | Keep status information clear and visible. | Yes    |
-| Chapter Reading                | 2. Match between system and real world          | Reading actions use familiar book-related terms.                               | 1            | Keep labels simple and familiar.           | Yes    |
-| Reading Moment / Your Thoughts | 3. User control and freedom                     | Users can save thoughts privately before revealing them.                       | 1            | Keep privacy choices clear.                | Yes    |
-| Discussion Locked              | 5. Error prevention                             | The locked state prevents users from seeing unrevealed thoughts.               | 1            | Explain why discussion is unavailable.     | Yes    |
-| Discussion                     | 9. Help users recognise and recover from errors | The interface explains when discussion is locked and how to return to reading. | 1            | Provide a clear way back to Reading.       | Yes    |
+The review focuses on five relevant usability heuristics. The notes describe what the current design is intended to communicate and what should be checked in the final prototype. They do not claim that issues were validated with participants.
 
+| Screen / area | Heuristic | Design review | Follow-up / verification |
+|---|---|---|---|
+| Home / Reading Now | 1. Visibility of system status | The screen includes the active book, individual reading progress and the current reveal status. These elements should make it clear where each reader is in the shared reading activity. | Check that progress and reveal states are visually distinct and understandable without explanation. |
+| Book Overview / Chapter context | 2. Match between system and the real world | Book, chapter and reading-progress language follows the reader's familiar mental model. | Keep labels consistent across Home, Book Overview and the reading checkpoint. Do not imply that the app contains a full ebook reader. |
+| Reading Moment / Your Thoughts | 3. User control and freedom | Private thoughts are captured before they are shared. The user should understand whether a note is saved privately and what action makes it eligible for reveal. | Make the private state and the confirmation action explicit. Check that users can return without accidentally revealing a note. |
+| Discussion Locked | 5. Error prevention | The locked state is intended to prevent access to the partner's thoughts before mutual confirmation. | State why discussion is locked, whose confirmation is still pending, and how to return to Reading. |
+| Discussion | 9. Help users recognise, diagnose and recover from errors | The discussion flow needs a clear distinction between revealed shared thoughts and the ongoing conversation. | Keep the return path to Reading visible and ensure that locked and available discussion states are not confused. |
 
-## AI Use in This Step
+## Review limitations
 
-ChatGPT · helped organise the UI review and refine descriptions.
+- No moderated usability testing was conducted.
+- The heuristic notes are based on the documented screen structure and intended interactions; they are not measured test findings.
+- No severity scores or “fixed” status are assigned because there is no recorded evaluation evidence to support those claims.
+- A contrast audit is not documented here. Colour contrast should be checked against the final Figma screens before handoff; no compliance result is claimed.
+- The review does not establish that the mutual reveal mechanic is usable or preferred by the target audience. It remains a product assumption.
+
+## AI use
+
+ChatGPT helped organise the heuristic-review structure and refine the wording. The screen descriptions and design decisions were reviewed against the SPOILER project documentation. No usability-test results were generated by AI.
