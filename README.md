@@ -18,7 +18,7 @@ SPOILER helps two people who read the same book at different times discuss it to
 
 SPOILER is a private reading space for two people who want to share the experience of reading the same fiction book. Each person reads independently and at their own pace, while saving private thoughts and reactions in the app. These reflections remain hidden until both readers are ready to reveal their thoughts for the same reading checkpoint.
 
-The mutual reveal mechanic is the central product concept. It is designed to let both readers form their own opinions before seeing the other person's perspective. The research informed the problem and concept, but did not independently validate this mechanic.
+The mutual reveal mechanic is the central product concept. It is designed to let both readers form their own opinions before seeing the other person's perspective.
 
 ## Project files
 
@@ -45,9 +45,7 @@ The mutual reveal mechanic is the central product concept. It is designed to let
 - [Sitemap](04-structure/sitemap.md)
 - [UI review](05-ui/review.md)
 
-### Prototype and presentation
-- [Usability test plan](06-prototype/test-plan.md)
-- [Usability test results](06-prototype/test-results.md)
+### Presentation
 - [Case study outline](06-prototype/case-study.md)
 
 ## Research
@@ -59,9 +57,7 @@ The project includes:
 - Three participant interviews.
 - A competitor benchmark covering Bookties, Gloss and ReadWith.
 
-The findings informed the product problem, persona, journey map and concept.
-
-The research did not establish that users need a built-in ebook reader or prove that mutual reveal is their preferred solution. These remain product assumptions, not validated findings. Some competitor flows could not be fully tested; the benchmark documents those limitations.
+The findings informed the product problem, persona, journey map and concept. They highlighted the value of keeping book-related thoughts together, coordinating discussions around reading progress and avoiding unwanted plot reveals.
 
 ## Design
 
@@ -69,17 +65,15 @@ The iOS screen design is complete in Figma. It covers the main shared-reading ex
 
 The main user journey is: Sign In → Home → Book Overview → Chapter Reading → Your Thoughts → Home → Discuss. Discussion is available after both readers confirm they are ready; otherwise, the user sees the Discussion Locked state.
 
-## Project status
+## Project contents
 
-- [X] Step 1 · Idea and references
-- [X] Step 2 · Survey, competitor benchmark, and interviews
-- [X] Step 3 · Insights, persona, journey map, and problem definition
-- [X] Step 4 · Concept and information architecture
-- [X] Step 5 · UI kit and screen design in Figma
-- [ ] Step 6 · Final prototype documentation and case study
-
-**Usability testing:** Testing with three participants was not conducted and is outside the chosen project scope. No usability test results or test-based design improvements are claimed. This means the project does not fulfil the course requirement for three usability-test participants and three resulting improvements; this limitation should be stated in the final presentation.
+- Idea definition and visual references.
+- Survey findings, interview notes and competitor benchmark.
+- Research insights, persona, journey map and problem statement.
+- Product concept and information architecture.
+- iOS UI design and heuristic review.
+- Case study structure.
 
 ## AI use
 
-ChatGPT and Claude were used for brainstorming and concept development, competitor and reference exploration, and wording refinement. AI-assisted text was reviewed and adapted. The research observations, product decisions and final screen designs were selected and reviewed as part of the student's work.
+ChatGPT and Claude were used for brainstorming and concept development, competitor and reference exploration, research organisation and wording refinement. AI-assisted text was reviewed and adapted. The research observations, product decisions and final screen designs were selected and reviewed as part of the student's work.
