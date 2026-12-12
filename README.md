@@ -7,15 +7,8 @@
 **Student:** Aliche Migal  
 **Platform:** iOS
 
-<<<<<<< HEAD
-Platform: iOS  
-
-- Figma Design: [Open SPOILER APP](https://www.figma.com/design/wxjTnemSoRF4X8ZLRqt3hY/SPOILER-APP?node-id=0-1&t=kP6ZHQMiXHRcLWlR-1)
-- FigJam Research Board: [Open SPOILER FIGJAM](https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?t=nSePldicRqFG0CLv-0)
-=======
 - **Figma Design:** [Open SPOILER APP](https://www.figma.com/design/wxjTnemSoRF4X8ZLRqt3hY/SPOILER-APP?node-id=0-1&t=kP6ZHQMiXHRcLWlR-1)
 - **FigJam research board:** [Open research board](https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
->>>>>>> 7b413af2b2468ac0ac56872f44619f7557651569
 
 ## The idea in one sentence
 
@@ -25,7 +18,7 @@ SPOILER helps two people who read the same book at different times discuss it to
 
 SPOILER is a private reading space for two people who want to share the experience of reading the same fiction book. Each person reads independently and at their own pace, while saving private thoughts and reactions in the app. These reflections remain hidden until both readers are ready to reveal their thoughts for the same reading checkpoint.
 
-The mutual reveal mechanic is the central concept of the product. It is designed to let both readers form their own opinions before seeing the other person's perspective. The research informed the problem and concept, but did not independently validate the mutual reveal mechanic.
+The mutual reveal mechanic is the central product concept. It is designed to let both readers form their own opinions before seeing the other person's perspective. The research informed the problem and concept, but did not independently validate this mechanic.
 
 ## Project files
 
@@ -59,15 +52,22 @@ The mutual reveal mechanic is the central concept of the product. It is designed
 
 ## Research
 
-The research explored how people share reactions about books, how they avoid spoilers, how they coordinate reading progress, and whether they would find it useful to reveal their thoughts only when both readers are ready.
+The research explored how people share reactions about books, avoid spoilers, coordinate reading progress, and keep track of thoughts they want to discuss.
 
-The project includes a survey with 12 responses, three participant interviews, and a competitor benchmark. The findings informed the product problem, persona, journey map, and concept.
+The project includes:
+- An online survey with 12 responses.
+- Three participant interviews.
+- A competitor benchmark covering Bookties, Gloss and ReadWith.
 
-The research did not establish that users need a built-in ebook reader or prove that the mutual reveal mechanic is the preferred solution. These remain product assumptions rather than validated findings.
+The findings informed the product problem, persona, journey map and concept.
+
+The research did not establish that users need a built-in ebook reader or prove that mutual reveal is their preferred solution. These remain product assumptions, not validated findings. Some competitor flows could not be fully tested; the benchmark documents those limitations.
 
 ## Design
 
-The iOS screen design is complete in Figma. The design covers the main shared-reading experience, including reading progress, private notes, reveal status, and the discussion states.
+The iOS screen design is complete in Figma. It covers the main shared-reading experience, including reading progress, private notes, reveal status, and locked and unlocked discussion states.
+
+The main user journey is: Sign In → Home → Book Overview → Chapter Reading → Your Thoughts → Home → Discuss. Discussion is available after both readers confirm they are ready; otherwise, the user sees the Discussion Locked state.
 
 ## Project status
 
@@ -78,8 +78,8 @@ The iOS screen design is complete in Figma. The design covers the main shared-re
 - [X] Step 5 · UI kit and screen design in Figma
 - [ ] Step 6 · Final prototype documentation and case study
 
-**Usability testing:** Testing with three participants is not included in this project. The test plan and results files are retained as documentation placeholders; no usability test results or design changes based on such testing are claimed.
+**Usability testing:** Testing with three participants was not conducted and is outside the chosen project scope. No usability test results or test-based design improvements are claimed. This means the project does not fulfil the course requirement for three usability-test participants and three resulting improvements; this limitation should be stated in the final presentation.
 
 ## AI use
 
-ChatGPT and Claude were used for brainstorming and concept development, competitor and reference exploration, and wording refinement. The final product decisions, screen designs, and project documentation were reviewed and adapted as part of the student's work.
+ChatGPT and Claude were used for brainstorming and concept development, competitor and reference exploration, and wording refinement. AI-assisted text was reviewed and adapted. The research observations, product decisions and final screen designs were selected and reviewed as part of the student's work.
