@@ -1,14 +1,16 @@
-# SPOILER · A Two-Person Shared Reading Companion · by Aliche Migal
+# SPOILER · A Two-Person Shared Reading Companion 
 
 <p align="center">
-  <img src="img/spoiler-logo.png" width="120" alt="SPOILER logo">
+  <img src="img/spoiler-logo.png" width="160" alt="SPOILER logo">
 </p>
+
+Student: Aliche Migal
 
 Platform: iOS  
 
-- Figma design file: www....
-- FigJam research board: wwww...
-- (https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
+- Figma Design: [Open SPOILER APP](https://www.figma.com/design/wxjTnemSoRF4X8ZLRqt3hY/SPOILER-APP?node-id=0-1&t=kP6ZHQMiXHRcLWlR-1)
+- FigJam research board: [Open FIGJAM]
+(https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
 
 ## The idea in one sentence
 
