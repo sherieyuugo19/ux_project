@@ -9,8 +9,7 @@ Student: Aliche Migal
 Platform: iOS  
 
 - Figma Design: [Open SPOILER APP](https://www.figma.com/design/wxjTnemSoRF4X8ZLRqt3hY/SPOILER-APP?node-id=0-1&t=kP6ZHQMiXHRcLWlR-1)
-- FigJam research board: [Open FIGJAM]
-(https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?node-id=0-1&t=cHHLMRUusNdsjOv5-1)
+- FigJam Research Board: [Open SPOILER FIGJAM](https://www.figma.com/board/fL6Bz4k1jeagOJk2a2SLAg/ux-research-Aliche-Migal?t=nSePldicRqFG0CLv-0)
 
 ## The idea in one sentence
 

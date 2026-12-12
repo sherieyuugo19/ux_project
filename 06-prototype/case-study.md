@@ -1,12 +1,53 @@
-# Case study · <App name> · 8 slides, 5 minutes
+# SPOILER · Case Study
 
-1. The person and the problem (30 s): persona, one quote, the problem statement
-2. What I did to find out (30 s): interviews, observation, benchmark, with numbers
-3. What I learned (45 s): three insights, and where my hypothesis was wrong
-4. The concept (30 s): value proposition, what is out of scope
-5. Structure (30 s): sitemap and user flow
-6. The prototype (60 s): live walk of the main journey on a phone
-7. The test and the fixes (45 s): 3 testers, the surprising finding, one before and after
-8. Next (30 s): what I would test next, what I learned about my way of working
+**SPOILER** is an iOS app concept for two people reading the same book at different speeds.
 
-Slides: case-study.pdf
+## Problem
+
+Readers often want to share thoughts about books but avoid discussions because of different reading speeds and possible spoilers.
+
+## Research
+
+- 12 survey responses.
+- 3 user interviews.
+- Competitor research: Bookties, Gloss and ReadWith.
+
+## Key Insights
+
+- 3/3 participants save or share book-related thoughts.
+- 2/3 experience difficulties discussing books at different reading speeds.
+- 2/3 avoid or struggle with discussions because of spoilers.
+
+## Solution
+
+SPOILER allows two readers to save private thoughts, quotes and highlights, track reading progress and reveal their thoughts only when both are ready.
+
+## Main Features
+
+- Shared reading space for two people.
+- Individual reading progress.
+- Private notes and quotes.
+- Mutual Reveal.
+- Spoiler-safe discussion.
+
+## Design
+
+**Visual direction:** Playful Editorial · Retro Print · Modern Book Journal.
+
+The interface uses bold colours, editorial typography, white cards, dark outlines and blue offset shadows.
+
+## Prototype
+
+[Open SPOILER Figma Prototype](https://www.figma.com/design/wxjTnemSoRF4X8ZLRqt3hY/SPOILER-APP?t=nSePldicRqFG0CLv-1)
+
+## Usability Testing
+
+Testing with 3 participants and the resulting improvements are pending.
+
+## Next Steps
+
+Complete prototype testing, improve the user flow based on feedback and prepare the final case study.
+
+## AI Use
+
+ChatGPT and Claude · brainstorming, research organisation, reference exploration and wording refinement. Final research findings and design decisions were reviewed and selected by me.
